@@ -1,5 +1,0 @@
-mountpoints:
-  /:
-    url: "https://author-p247456-e2429051.adobeaemcloud.com/bin/franklin.delivery/m227251/aem-xwalk/main"
-    type: "markup"
-    suffix: ".html"
