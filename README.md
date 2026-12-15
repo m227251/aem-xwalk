@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--aem-xwalk--m227251.aem.page/
+- Live: https://main--aem-xwalk--m227251.aem.live/
 
 ## Documentation
 
