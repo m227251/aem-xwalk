@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://main-aem-xwalk--m227251.aem.live/sitemap.xml
